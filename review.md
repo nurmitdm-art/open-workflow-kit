@@ -1,0 +1,11 @@
+# Lightweight routine review
+- What outcome still matters?
+- How often does the routine run? Is event-based checking feasible?
+- What is the estimated effort per run (1–10), and what drives it? Do not label the estimate as measured tokens.
+- What evidence exists of useful results, false positives, missed events, and errors?
+- What is the cost of a late or missed result?
+- Keep rare but high-value monitors; don't treat an empty check as failure.
+- Reduce duplicate reads before reducing useful frequency.
+- Use synthetic positive and negative test cases for a proposed change; check coverage, deduplication and rollback before switching.
+- Retire a routine when its purpose has ended; keep a rollback copy where appropriate.
+- Review improvements at your existing periodic review instead of creating another continuous monitoring process.

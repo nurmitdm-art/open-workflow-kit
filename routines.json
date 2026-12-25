@@ -1,0 +1,5 @@
+[
+  {"name":"Weekly learning review","runs_per_week":1,"effort_per_run":3,"benefit":"medium","urgency":"low"},
+  {"name":"Event-driven task intake (example volume)","runs_per_week":14,"effort_per_run":2,"benefit":"high","urgency":"medium"},
+  {"name":"Monthly experiment review (weekly average)","runs_per_week":0.2308,"effort_per_run":4,"benefit":"medium","urgency":"low"}
+]
